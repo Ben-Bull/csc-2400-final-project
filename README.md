@@ -14,10 +14,10 @@ An output will look like the time it takes to complete the game using a predefin
 In-game Optimization Spreadsheet: https://docs.google.com/spreadsheets/d/1PI8f8Hs-sWApmiEnL6VNyektc-77cWffpSFwHtN0xAE/edit?usp=sharing
 
 ### Team Members
-- Ben Bull:
-- Jackson Phibbs:
-- Caelum Pitts: 
-- Hayden Queener: 
+- Ben Bull: Managing repo and documentation, genetic algo
+- Jackson Phibbs: Game research and expertise (and hours of spreadsheet slop)
+- Caelum Pitts: Brute force algo
+- Hayden Queener: Presentation lead, A* algo
 
 ### Algorithms
 Explain all three required algorithms:
@@ -27,13 +27,16 @@ Explain all three required algorithms:
 problem?
 
 ### Building and Running
-List dependencies and exact commands necessary to compile and execute the project.
-For example, for a C++ implementation:
+To run this program, ensure Python is installed (the version used in this project is Python 3.14) and run the following from the root of the folder
 ```bash
-g++ -std=c++17 src/brute_force/main.cpp -o brute_force
-./brute_force
+    cd src
+    python bruteforce.py
 ```
-Your instructions must match your actual files and operating environment.
+
+This project is run on Windows 11. In order to run this on Mac or Linux, the second command in line should be as follows:
+```bash
+    python3 bruteforce.py
+```
 
 ### Example Input and Output
 Show at least one small example of a successful run.
@@ -44,6 +47,4 @@ section may say *work in progress* during development, but must be completed by
 final submission.
 
 ### Generative AI Statement:
-Your `README.md` must include a statement on if and how generative AI models were
-used within the project. It should list the model/company used, and the scope of
-the assistance.
+Generative AI was utilized for debugging and providing a rough outline for certain parts of code.
