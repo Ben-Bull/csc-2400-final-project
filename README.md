@@ -47,4 +47,4 @@ section may say *work in progress* during development, but must be completed by
 final submission.
 
 ### Generative AI Statement:
-Generative AI was utilized for debugging and providing a rough outline for certain parts of code.
+Generative AI was utilized generally for debugging. If it was used in code elsewhere, it will be specified. None of the presentation materials or spreadsheets used AI generation.
