@@ -4,7 +4,7 @@
     Purpose - Brute Force solving algorithm
 '''
 from treebrute import *
-from tables import *
+from tablesbrute import *
 import time
 
 TIME_LIMIT = 3600     # force quit after one hour and give best result so far
