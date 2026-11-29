@@ -5,6 +5,9 @@
 '''
 from treebrute import *
 from tables import *
+import time
+
+TIME_LIMIT = 3600     # force quit after one hour and give best result so far
 
 # For every resource:
 #   (table when trees are NOT unlocked,
@@ -121,21 +124,28 @@ def _price_ending(lv, cactus, dino, maze):
 #   (a) tries to finish with the ending from here, and
 #   (b) for each main upgrade that can be bought next, buys it and recurses.
 
-def find_fastest_path():
-    best_total = None          # fastest complete run found so far
-    best_steps = None          # its list of purchases
-    explored = 0               # how many purchase sequences were tried
-    path = []                  # main purchases made on the current branch
+def find_fastest_path(time_limit=TIME_LIMIT):
+    best_total = None
+    best_steps = None
+    explored = 0
+    path = []
+    timed_out = False
+    deadline = time.monotonic() + time_limit
 
     def explore(state, elapsed):
-        nonlocal best_total, best_steps, explored
+        nonlocal best_total, best_steps, explored, timed_out
+
+        if timed_out:
+            return
+        if time.monotonic() >= deadline:
+            timed_out = True
+            return
 
         if best_total is not None and elapsed >= best_total:
-            return                                    # this branch cannot win
+            return
         explored += 1
         lv = dict(zip(MAIN_NAMES, state))
 
-        # (a) What if we stop buying main upgrades here and just do the ending?
         result = best_ending(lv)
         if result is not None:
             ending_seconds, ending_steps = result
@@ -144,26 +154,30 @@ def find_fastest_path():
                 best_total = total
                 best_steps = list(path) + ending_steps
 
-        # (b) Otherwise buy one more main upgrade, in every possible way.
         rates = farm_rates(lv)
         for i, node in enumerate(MAIN_NODES):
+            if timed_out:
+                break                                 # stop trying siblings
             level = state[i]
             if level >= node.maxlevel:
-                continue                              # already maxed
-            if lv.get(PARENT[node.data], 1) < 1:      # "Start" is not in lv -> counts as 1
-                continue                              # parent not bought yet
+                continue
+            if lv.get(PARENT[node.data], 1) < 1:
+                continue
             seconds = purchase_time(node.cost[level], rates)
             if seconds is None:
-                continue                              # cannot farm what it costs yet
+                continue
 
             path.append((label(node, level + 1), node.cost[level], seconds))
             explore(state[:i] + (level + 1,) + state[i + 1:],
                     round(elapsed + seconds, 4))
             path.pop()
 
-    start = tuple(n.level for n in MAIN_NODES)        # everything at level 0
-    explore(start, 0.0)
-    return best_total, best_steps, explored
+    start = tuple(n.level for n in MAIN_NODES)
+    try:
+        explore(start, 0.0)
+    except KeyboardInterrupt:                         # Ctrl+C also keeps the best so far
+        timed_out = True
+    return best_total, best_steps, explored, timed_out
 
 
 # print the fastest path
@@ -180,13 +194,19 @@ def cost_text(cost):
 def main():
     print("Running, please wait...")
 
-    total, steps, explored = find_fastest_path()
+    total, steps, explored, timed_out = find_fastest_path()
     if total is None or steps is None:
-        print("No path to the Leaderboard was found.")
+        if timed_out:
+            print("Stopped before any complete path to the Leaderboard was found.")
+        else:
+            print("No path to the Leaderboard was found.")
         return
 
+    if timed_out:
+        print("\n*** STOPPED EARLY: this is the best path found so far, "
+              "not guaranteed to be the fastest. ***\n")
+
     print(f"FASTEST PATH: {len(steps)} purchases, {total:,.4f} seconds ({print_result(total)})")
-    print("(Weird Substance = Wood rate / 2)\n")
     print(f"{'#':>3}  {'purchase':<22}{'cost':<40}{'farm seconds':>16}{'elapsed seconds':>18}")
     print("-" * 101)
     clock = 0.0
