@@ -3,7 +3,7 @@
     Date - 11/20/26
     Purpose - Brute Force solving algorithm
 '''
-from tree import *
+from treebrute import *
 from tables import *
 
 # For every resource:
