@@ -161,6 +161,7 @@ node_q = Node("Leaderboard", 0, 1, [{
 #forming the tree
 root.children.append(node_b)
 root.children.append(node_c)
+root.children.append(node_q)
 node_b.children.append(node_d)
 node_b.children.append(node_e)
 node_e.children.append(node_f)
