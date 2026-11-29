@@ -3,7 +3,7 @@
     Date - 11/20/26
     Purpose - Brute Force solving algorithm
 '''
-from tree import *
+from treebrute import *
 from tables import *
 
 # For every resource:
@@ -15,7 +15,7 @@ from tables import *
 
 FARMING = {
     items.Hay: (HAY, HAY, None, "Grass Yield", 1),
-    items.Wood: (WOOD_BUSHES, WOOD_TREES, "Bushes", "Trees", 0),
+    items.Wood: (WOOD_BUSHES, WOOD_TREES, "Plant", "Trees", 0),
     items.Carrot: (CARROTS_NO_TREES, CARROTS_TREES, "Carrots", "Carrots", 0),
     items.Pumpkin: (PUMPKINS, PUMPKINS, "Pumpkins", "Pumpkins", 0),
     items.Cactus: (CACTUS, CACTUS, "Cactus", "Cactus", 0),
@@ -178,6 +178,8 @@ def cost_text(cost):
 
 
 def main():
+    print("Running, please wait...")
+
     total, steps, explored = find_fastest_path()
     if total is None or steps is None:
         print("No path to the Leaderboard was found.")
