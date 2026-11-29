@@ -139,3 +139,6 @@ GOLD = [
     [ 1.5633,  2.3449,  3.5174,  5.2762,  7.9141, 11.6608],   # farm 22x22
     [ 2.2370,  3.3554,  5.0332,  7.5500, 11.3249, 16.9874],   # farm 32x32
 ]
+
+# Weird Substance (used under the assumption given by Jackson that the rate is half of the rate of wood)
+WEIRD_SUBSTANCE = [n / 2 for n in WOOD_TREES]
