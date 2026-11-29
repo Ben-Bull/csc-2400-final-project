@@ -1,0 +1,74 @@
+--- Brute Force Algorithm Output ---
+
+Running, please wait...
+
+*** STOPPED EARLY: this is the best path found so far, not guaranteed to be the fastest. ***
+
+FASTEST PATH: 63 purchases, 92,090,104.1986 seconds (25580h 35m 04s)
+  #  purchase              cost                                        farm seconds   elapsed seconds
+-----------------------------------------------------------------------------------------------------
+  1  Drone Speed L1        20 Hay                                           20.5318           20.5318
+  2  Grass Yield L1        100 Hay                                          69.4734           90.0052
+  3  Grass Yield L2        300 Hay                                         104.2101          194.2153
+  4  Expand Farm Size L1   30 Hay                                            5.2105          199.4258
+  5  Plant                 50 Hay                                            8.4345          207.8603
+  6  Drone Speed L2        20 Wood                                          33.0852          240.9455
+  7  Grass Yield L3        500 Wood                                        837.8016        1,078.7471
+  8  Grass Yield L4        2,500 Wood                                    4,189.0080        5,267.7551
+  9  Grass Yield L5        12,500 Wood                                  20,945.0402       26,212.7953
+ 10  Grass Yield L6        62,500 Wood                                 104,725.2011      130,937.9964
+ 11  Grass Yield L7        312,000 Wood                                522,788.2038      653,726.2002
+ 12  Grass Yield L8        1,560,000 Wood                            2,613,941.0188    3,267,667.2190
+ 13  Grass Yield L9        7,810,000 Wood                           13,086,461.1260   16,354,128.3450
+ 14  Grass Yield L10       39,100,000 Wood                          65,516,085.7909   81,870,214.1359
+ 15  Expand Farm Size L2   20 Wood                                          33.5121   81,870,247.6480
+ 16  Carrots L1            50 Wood                                          39.5507   81,870,287.1987
+ 17  Drone Speed L3        50 Wood, 50 Carrot                              148.3883   81,870,435.5870
+ 18  Drone Speed L4        500 Carrot                                      888.5730   81,871,324.1600
+ 19  Drone Speed L5        1,000 Carrot                                  1,515.8405   81,872,840.0005
+ 20  Expand Farm Size L3   30 Wood, 20 Carrot                               53.6977   81,872,893.6982
+ 21  Expand Farm Size L4   100 Wood, 50 Carrot                              86.4273   81,872,980.1255
+ 22  Carrots L2            250 Wood                                         55.4988   81,873,035.6243
+ 23  Carrots L3            1,250 Wood                                      277.4941   81,873,313.1184
+ 24  Carrots L4            6,250 Wood                                    1,387.4706   81,874,700.5890
+ 25  Carrots L5            31,200 Wood                                   6,926.2532   81,881,626.8422
+ 26  Carrots L6            156,000 Wood                                 34,631.2658   81,916,258.1080
+ 27  Carrots L7            781,000 Wood                                173,378.3244   82,089,636.4324
+ 28  Carrots L8            3,910,000 Wood                              868,001.5984   82,957,638.0308
+ 29  Carrots L9            19,500,000 Wood                           4,328,908.2271   87,286,546.2579
+ 30  Trees L1              50 Wood, 70 Carrot                               11.2551   87,286,557.5130
+ 31  Carrots L10           97,700,000 Wood                           4,779,936.9851   92,066,494.4981
+ 32  Trees L2              300 Hay                                           0.0390   92,066,494.5371
+ 33  Trees L3              1,200 Hay                                         0.1560   92,066,494.6931
+ 34  Trees L4              4,800 Hay                                         0.6241   92,066,495.3172
+ 35  Trees L5              19,200 Hay                                        2.4965   92,066,497.8137
+ 36  Pumpkins L1           500 Wood, 200 Carrot                              1.6873   92,066,499.5010
+ 37  Pumpkins L2           1,000 Carrot                                      0.7921   92,066,500.2931
+ 38  Pumpkins L3           4,000 Carrot                                      3.1682   92,066,503.4613
+ 39  Pumpkins L4           16,000 Carrot                                    12.6729   92,066,516.1342
+ 40  Pumpkins L5           64,000 Carrot                                    50.6914   92,066,566.8256
+ 41  Pumpkins L6           256,000 Carrot                                  202.7657   92,066,769.5913
+ 42  Expand Farm Size L5   1,000 Pumpkin                                    19.0270   92,066,788.6183
+ 43  Pumpkins L7           1,020,000 Carrot                                791.0214   92,067,579.6397
+ 44  Pumpkins L8           4,100,000 Carrot                              3,179.5960   92,070,759.2357
+ 45  Expand Farm Size L6   8,000 Pumpkin                                    34.4429   92,070,793.6786
+ 46  Expand Farm Size L7   64,000 Pumpkin                                  279.1113   92,071,072.7899
+ 47  Expand Farm Size L8   512,000 Pumpkin                               2,229.6544   92,073,302.4443
+ 48  Cactus L1             5,000 Pumpkin                                    19.7027   92,073,322.1470
+ 49  Cactus L2             20,000 Pumpkin                                   78.8107   92,073,400.9577
+ 50  Cactus L3             120,000 Pumpkin                                 472.8639   92,073,873.8216
+ 51  Cactus L4             720,000 Pumpkin                               2,837.1835   92,076,711.0051
+ 52  Water L1              50 Wood                                           0.1149   92,076,711.1200
+ 53  Fertilizer L1         500 Wood                                          1.1489   92,076,712.2689
+ 54  Mazes L1              1,000 Weird Substance                             4.5956   92,076,716.8645
+ 55  Mazes L2              12,000 Cactus                                    14.8094   92,076,731.6739
+ 56  Mazes L3              72,000 Cactus                                    88.8562   92,076,820.5301
+ 57  Mazes L4              432,000 Cactus                                  533.1375   92,077,353.6676
+ 58  Mazes L5              2,590,000 Cactus                              3,196.3565   92,080,550.0241
+ 59  Dinosaurs L1          2,000 Cactus                                      2.4682   92,080,552.4923
+ 60  Dinosaurs L2          12,000 Cactus                                    14.8094   92,080,567.3017
+ 61  Dinosaurs L3          72,000 Cactus                                    88.8562   92,080,656.1579
+ 62  Dinosaurs L4          432,000 Cactus                                  533.1375   92,081,189.2954
+ 63  Leaderboard           2,000,000 Bone, 1,000,000 Gold                8,914.9032   92,090,104.1986
+
+purchase sequences explored: 416,535,769
