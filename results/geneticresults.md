@@ -1,3 +1,5 @@
+## These are the results of the first test. The parameters were a generation count of 200 and a mutation rate of 0.2
+
 Generation 1/200: success=False, ticks=100000
 Generation 2/200: success=False, ticks=100000
 Generation 3/200: success=False, ticks=100000
@@ -245,3 +247,6 @@ Resources remaining:
   Bone: 200717.10
   Gold: 92508.99
   Weird Substance: 175947.06
+
+## After a further iteration of the code to track what was being upgraded, the following was outputted. Parameters were 100 generations and 0.05 mutation rate
+
