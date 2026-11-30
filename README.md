@@ -39,12 +39,10 @@ This project is run on Windows 11. In order to run this on Mac or Linux, the sec
 ```
 
 ### Example Input and Output
-Show at least one small example of a successful run.
+Input will be the tree file that we customized to our scenarios. Output is a series of upgrades given as the following: *insert*
 
 ### Experimental Results
-Explain how algorithms are evaluated, and link to results in the repository. This
-section may say *work in progress* during development, but must be completed by
-final submission.
+Results are hosted in the GitHub repo under the results folder. Algorithms will be evaluated based on how quickly the applied path finishes a full reset of the game. The results of that will be entered into both the presentation and the "!results.txt" file in the results folder.
 
 ### Generative AI Statement:
 Generative AI was utilized generally for debugging. If it was used in code elsewhere, it will be specified. None of the presentation materials or spreadsheets used AI generation.
