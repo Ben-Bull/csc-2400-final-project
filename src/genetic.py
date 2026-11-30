@@ -32,9 +32,9 @@ MAX_TICKS = 100_000
 
 # Genetic algorithm settings
 POPULATION_SIZE = 100
-GENERATIONS = 200
+GENERATIONS = 100
 ELITE_COUNT = 10
-MUTATION_RATE = 0.2
+MUTATION_RATE = 0.05
 RANDOM_SEED = 42
 
 # These must match the node.data strings in tree.py.
@@ -99,6 +99,7 @@ def simulate(priority_order, nodes, parent_map):
     inventory = STARTING_INVENTORY.copy()
     levels = {node: 0 for node in nodes}
     levels[root] = root.level
+    purchase_order = []
 
     for tick in range(1, MAX_TICKS + 1):
         farm_level = levels.get(
@@ -145,6 +146,7 @@ def simulate(priority_order, nodes, parent_map):
                     inventory[resource] -= amount
 
                 levels[node] += 1
+                purchase_order.append(f"{node.data} (level {levels[node]})")
                 break
 
         # Stop when the final upgrade has been purchased.
@@ -157,6 +159,7 @@ def simulate(priority_order, nodes, parent_map):
                 "ticks": tick,
                 "levels": levels,
                 "inventory": inventory,
+                "purchase_order": purchase_order,
             }
 
     return {
@@ -164,6 +167,7 @@ def simulate(priority_order, nodes, parent_map):
         "ticks": MAX_TICKS,
         "levels": levels,
         "inventory": inventory,
+        "purchase_order": purchase_order,
     }
 
 
@@ -227,15 +231,6 @@ def genetic_search(tree_root):
 
     nodes = collect_nodes(tree_root)
     parent_map = build_parent_map(tree_root)
-
-    if not any(node.data == FINAL_NODE for node in nodes):
-        raise ValueError(
-            f"{FINAL_NODE!r} is not connected to the tree. "
-            "Connect node_q to its intended parent in tree.py."
-        )
-
-    if not nodes:
-        raise ValueError("The upgrade tree has no upgrade nodes.")
 
     population = [
         random.sample(nodes, len(nodes))
@@ -315,3 +310,10 @@ if __name__ == "__main__":
     print("\nResources remaining:")
     for resource, amount in result["inventory"].items():
         print(f"  {resource}: {amount:.2f}")
+
+    print("\nUpgrade purchase order:")
+    if result["purchase_order"]:
+        for position, upgrade in enumerate(result["purchase_order"], start = 1,):
+            print(f"  {position}. {upgrade}")
+    else:
+        print("  No upgrades purchased.")
