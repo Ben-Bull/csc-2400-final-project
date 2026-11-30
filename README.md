@@ -29,6 +29,7 @@ Explain all three required algorithms:
         already fastest solution path, it gives up and moves to the next state.
 
 2. **Genetic Algorithm:** How are candidate solutions represented and evolved?
+    - Candidate results are represented through a single-line response informing of the iteration count, if the path completes to the leaderboard, and the amount of ticks taken on the iteration. Each instance was crossed with another one partially if applicable and that result was slightly mutated to either go for a new node or ditch a node.
 3. **A\*:** What algorithm did you choose, and how does it work on your
 problem?
 
