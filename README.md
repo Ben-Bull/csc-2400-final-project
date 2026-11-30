@@ -22,6 +22,12 @@ In-game Optimization Spreadsheet: https://docs.google.com/spreadsheets/d/1PI8f8H
 ### Algorithms
 Explain all three required algorithms:
 1. **Brute Force:** How does it systematically explore possible solutions?
+                -   The brute force algorithm is essentially a depth-first search where it will try
+                    to get to ending from every state and then buy a node or upgrade and repeat from
+                    the new state. This notably takes a very very long time with the amount of available
+                    nodes and upgrades, so when a state's solution path crosses the threshold of the
+                    already fastest solution path, it gives up and moves to the next state.
+                    
 2. **Genetic Algorithm:** How are candidate solutions represented and evolved?
 3. **A\*:** What algorithm did you choose, and how does it work on your
 problem?
