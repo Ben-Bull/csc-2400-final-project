@@ -37,6 +37,11 @@ ELITE_COUNT = 10
 MUTATION_RATE = 0.05
 RANDOM_SEED = 42
 
+# Growth-table settings
+SPEED_INDEX = 0       # Table column: 0 through 5
+MAX_TICKS = 100_000
+SECONDS_PER_TICK = 60  # Set this to the game's real seconds per simulator tick
+
 # These must match the node.data strings in tree.py.
 FARM_SIZE_NODE = "Expand Farm Size"
 TREES_NODE = "Trees"
@@ -79,6 +84,28 @@ def farm_index_for_level(level):
     Edit this if your game's level-to-farm-size mapping differs.
     """
     return min(max(level, 0), 9)
+
+
+def estimate_game_time(ticks, seconds_per_tick):
+    """Convert simulated ticks to estimated real-world game time."""
+    total_seconds = ticks * seconds_per_tick
+
+    days, remainder = divmod(int(total_seconds), 86_400)
+    hours, remainder = divmod(remainder, 3_600)
+    minutes, seconds = divmod(remainder, 60)
+
+    parts = []
+    if days:
+        parts.append(f"{days} day{'s' if days != 1 else ''}")
+    if hours:
+        parts.append(f"{hours} hour{'s' if hours != 1 else ''}")
+    if minutes:
+        parts.append(f"{minutes} minute{'s' if minutes != 1 else ''}")
+    if seconds or not parts:
+        parts.append(f"{seconds} second{'s' if seconds != 1 else ''}")
+
+    return ", ".join(parts)
+
 
 
 def can_afford(inventory, cost):
@@ -311,9 +338,15 @@ if __name__ == "__main__":
     for resource, amount in result["inventory"].items():
         print(f"  {resource}: {amount:.2f}")
 
-    print("\nUpgrade purchase order:")
-    if result["purchase_order"]:
-        for position, upgrade in enumerate(result["purchase_order"], start = 1,):
-            print(f"  {position}. {upgrade}")
+    if result["success"]:
+        print(f"\n{FINAL_NODE} unlocked after {result['ticks']} ticks.")
+        print(
+            "Estimated game time: "
+            f"{estimate_game_time(result['ticks'], SECONDS_PER_TICK)}"
+        )
     else:
-        print("  No upgrades purchased.")
+        print(f"\n{FINAL_NODE} was not unlocked within {MAX_TICKS} ticks.")
+        print(
+            "Simulated up to: "
+            f"{estimate_game_time(result['ticks'], SECONDS_PER_TICK)}"
+    )

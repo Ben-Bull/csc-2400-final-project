@@ -455,3 +455,156 @@ Upgrade purchase order:
   54. Expand Farm Size (level 6)
   55. Dinosaurs (level 3)
   56. Grass Yield (level 6)
+
+## Run 3, which used the same parameters as run 2 (but adds a simulated time counter)
+
+Generation 1/100: success=False, ticks=100000
+Generation 2/100: success=False, ticks=100000
+Generation 3/100: success=False, ticks=100000
+Generation 4/100: success=False, ticks=100000
+Generation 5/100: success=False, ticks=100000
+Generation 6/100: success=False, ticks=100000
+Generation 7/100: success=False, ticks=100000
+Generation 8/100: success=False, ticks=100000
+Generation 9/100: success=False, ticks=100000
+Generation 10/100: success=False, ticks=100000
+Generation 11/100: success=False, ticks=100000
+Generation 12/100: success=False, ticks=100000
+Generation 13/100: success=False, ticks=100000
+Generation 14/100: success=False, ticks=100000
+Generation 15/100: success=False, ticks=100000
+Generation 16/100: success=False, ticks=100000
+Generation 17/100: success=False, ticks=100000
+Generation 18/100: success=False, ticks=100000
+Generation 19/100: success=False, ticks=100000
+Generation 20/100: success=False, ticks=100000
+Generation 21/100: success=False, ticks=100000
+Generation 22/100: success=False, ticks=100000
+Generation 23/100: success=False, ticks=100000
+Generation 24/100: success=False, ticks=100000
+Generation 25/100: success=False, ticks=100000
+Generation 26/100: success=False, ticks=100000
+Generation 27/100: success=False, ticks=100000
+Generation 28/100: success=False, ticks=100000
+Generation 29/100: success=False, ticks=100000
+Generation 30/100: success=False, ticks=100000
+Generation 31/100: success=False, ticks=100000
+Generation 32/100: success=False, ticks=100000
+Generation 33/100: success=False, ticks=100000
+Generation 34/100: success=False, ticks=100000
+Generation 35/100: success=False, ticks=100000
+Generation 36/100: success=False, ticks=100000
+Generation 37/100: success=False, ticks=100000
+Generation 38/100: success=False, ticks=100000
+Generation 39/100: success=False, ticks=100000
+Generation 40/100: success=False, ticks=100000
+Generation 41/100: success=False, ticks=100000
+Generation 42/100: success=False, ticks=100000
+Generation 43/100: success=False, ticks=100000
+Generation 44/100: success=False, ticks=100000
+Generation 45/100: success=False, ticks=100000
+Generation 46/100: success=False, ticks=100000
+Generation 47/100: success=False, ticks=100000
+Generation 48/100: success=False, ticks=100000
+Generation 49/100: success=False, ticks=100000
+Generation 50/100: success=False, ticks=100000
+Generation 51/100: success=False, ticks=100000
+Generation 52/100: success=False, ticks=100000
+Generation 53/100: success=False, ticks=100000
+Generation 54/100: success=False, ticks=100000
+Generation 55/100: success=False, ticks=100000
+Generation 56/100: success=False, ticks=100000
+Generation 57/100: success=False, ticks=100000
+Generation 58/100: success=False, ticks=100000
+Generation 59/100: success=False, ticks=100000
+Generation 60/100: success=False, ticks=100000
+Generation 61/100: success=False, ticks=100000
+Generation 62/100: success=False, ticks=100000
+Generation 63/100: success=False, ticks=100000
+Generation 64/100: success=False, ticks=100000
+Generation 65/100: success=False, ticks=100000
+Generation 66/100: success=False, ticks=100000
+Generation 67/100: success=False, ticks=100000
+Generation 68/100: success=False, ticks=100000
+Generation 69/100: success=False, ticks=100000
+Generation 70/100: success=False, ticks=100000
+Generation 71/100: success=False, ticks=100000
+Generation 72/100: success=False, ticks=100000
+Generation 73/100: success=False, ticks=100000
+Generation 74/100: success=False, ticks=100000
+Generation 75/100: success=False, ticks=100000
+Generation 76/100: success=False, ticks=100000
+Generation 77/100: success=False, ticks=100000
+Generation 78/100: success=False, ticks=100000
+Generation 79/100: success=False, ticks=100000
+Generation 80/100: success=False, ticks=100000
+Generation 81/100: success=False, ticks=100000
+Generation 82/100: success=False, ticks=100000
+Generation 83/100: success=False, ticks=100000
+Generation 84/100: success=False, ticks=100000
+Generation 85/100: success=False, ticks=100000
+Generation 86/100: success=False, ticks=100000
+Generation 87/100: success=False, ticks=100000
+Generation 88/100: success=False, ticks=100000
+Generation 89/100: success=False, ticks=100000
+Generation 90/100: success=False, ticks=100000
+Generation 91/100: success=False, ticks=100000
+Generation 92/100: success=False, ticks=100000
+Generation 93/100: success=False, ticks=100000
+Generation 94/100: success=False, ticks=100000
+Generation 95/100: success=False, ticks=100000
+Generation 96/100: success=False, ticks=100000
+Generation 97/100: success=False, ticks=100000
+Generation 98/100: success=False, ticks=100000
+Generation 99/100: success=False, ticks=100000
+Generation 100/100: success=False, ticks=100000
+
+Best strategy:
+  1. Carrots
+  2. Drone Speed
+  3. Cactus
+  4. Water
+  5. Leaderboard
+  6. PolyCulture
+  7. Plant
+  8. Expand Farm Size
+  9. Sunflowers
+  10. Dinosaurs
+  11. Pumpkins
+  12. Grass Yield
+  13. Mazes
+  14. Fertilizer
+  15. Trees
+  16. Megafarm
+
+Leaderboard was not unlocked within 100000 ticks.
+
+Upgrade levels reached:
+  Drone Speed: level 5
+  Expand Farm Size: level 6
+  Plant: level 1
+  Carrots: level 5
+  Water: level 6
+  Fertilizer: level 4
+  Mazes: level 3
+  Megafarm: level 3
+  Sunflowers: level 1
+  Trees: level 5
+  Pumpkins: level 4
+  Cactus: level 1
+  Dinosaurs: level 3
+  PolyCulture: level 3
+  Grass Yield: level 6
+
+Resources remaining:
+  Hay: 73381.06
+  Wood: 100697.04
+  Carrot: 10297.99
+  Pumpkin: 7303.48
+  Cactus: 164272.80
+  Bone: 200717.10
+  Gold: 92508.99
+  Weird Substance: 175947.06
+
+Leaderboard was not unlocked within 100000 ticks.
+Simulated up to: 69 days, 10 hours, 40 minutes
