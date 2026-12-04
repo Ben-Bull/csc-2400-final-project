@@ -141,4 +141,5 @@ GOLD = [
 ]
 
 # Weird Substance (used under the assumption given by Jackson that the rate is half of the rate of wood)
-WEIRD_SUBSTANCE = [n / 2 for n in WOOD_TREES]
+WEIRD_SUBSTANCE = [[n / 2 for n in row] for row in WOOD_TREES]
+
