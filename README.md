@@ -26,13 +26,14 @@ Explain all three required algorithms:
 
 2. **Genetic Algorithm:** How are candidate solutions represented and evolved?
     - Candidate results are represented through a single-line response informing of the iteration count, if the path completes to the leaderboard, and the amount of ticks taken on the iteration. Each instance was crossed with another one partially if applicable and that result was slightly mutated to either go for a new node or ditch a node.
-3. **A\*:** What algorithm did you choose, and how does it work on your
-problem?
+
+3. **A\*:** What algorithm did you choose, and how does it work on your problem?
+    - The algorithm chosen is A\*, which is a pathfinding algorithm that aims to find the shortest path in a graph through a heuristic that finds a broader goal then narrows the goal down to a more accurate point. It will work on the problem by taking the tree and running the algorithm a few times to narrow down to a specific path.
 
 ### Building and Running
-To run this program, ensure Python is installed (the version used in this project is Python 3.14) and run the following from the root of the folder
+To run this program, ensure Python is installed (the version used in this project is Python 3.14) and run the following from the root of the folder. "bruteforce" can be replaced with "astar" and "genetic" for the other algorithms.
 ```bash
-    cd src
+    cd src/bruteforce
     python bruteforce.py
 ```
 
@@ -42,7 +43,7 @@ This project is run on Windows 11. In order to run this on Mac or Linux, the sec
 ```
 
 ### Example Input and Output
-Input will be the tree file that we customized to our scenarios. Output is a series of upgrades given as the following: *insert*
+Input will be the tree file that we customized to our scenarios. Output is a series of upgrades that are then inserted into the game in that order and that outputs a time that will be in results/finalresults.txt
 
 ### Experimental Results
 Results are hosted in the GitHub repo under the results folder. Algorithms will be evaluated based on how quickly the applied path finishes a full reset of the game. The results of that will be entered into both the presentation and the "!results.txt" file in the results folder.
