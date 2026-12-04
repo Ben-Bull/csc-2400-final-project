@@ -1,0 +1,203 @@
+FASTEST ROUTE TO THE LEADERBOARD UNLOCK
+================================================================
+Total time: 9h 19m 42s  (33,582 seconds)
+A* states expanded (may not be most optimal): 15,229
+
+STEPS
+----------------------------------------------------------------
+ 1. Speed level 1   (costs 20 Hay)
+      farm 21s: Hay 21s
+      clock: 21s
+ 2. Expand level 1   (costs 30 Hay)
+      farm 21s: Hay 21s
+      clock: 41s
+ 3. Expand level 2   (costs 20 Wood)
+      farm 33s: Wood 33s
+      clock: 1m 14s
+ 4. Speed level 2   (costs 20 Wood)
+      farm 24s: Wood 24s
+      clock: 1m 38s
+ 5. Carrots level 1   (costs 50 Wood)
+      farm 40s: Wood 40s
+      clock: 2m 18s
+ 6. Trees level 1   (costs 50 Wood, 70 Carrot)
+      farm 3m 12s: Wood 40s, Carrot 2m 32s
+      clock: 5m 30s
+ 7. Expand level 3   (costs 30 Wood, 20 Carrot)
+      farm 39s: Wood 6s, Carrot 33s
+      clock: 6m 8s
+ 8. Carrots level 2   (costs 250 Wood)
+      farm 29s: Wood 29s
+      clock: 6m 37s
+ 9. Speed level 3   (costs 50 Wood, 50 Carrot)
+      farm 39s: Wood 6s, Carrot 33s
+      clock: 7m 16s
+10. Grass level 1   (costs 100 Hay)
+      farm 30s: Hay 30s
+      clock: 7m 46s
+11. Grass level 2   (costs 300 Hay)
+      farm 45s: Hay 45s
+      clock: 8m 31s
+12. Trees level 2   (costs 300 Hay)
+      farm 23s: Hay 23s
+      clock: 8m 53s
+13. Expand level 4   (costs 100 Wood, 50 Carrot)
+      farm 28s: Wood 6s, Carrot 23s
+      clock: 9m 22s
+14. Grass level 3   (costs 500 Wood)
+      farm 20s: Wood 20s
+      clock: 9m 42s
+15. Trees level 3   (costs 1,200 Hay)
+      farm 45s: Hay 45s
+      clock: 10m 27s
+16. Carrots level 3   (costs 1,250 Wood)
+      farm 26s: Wood 26s
+      clock: 10m 52s
+17. Speed level 4   (costs 500 Carrot)
+      farm 1m 51s: Carrot 1m 51s
+      clock: 12m 43s
+18. Grass level 4   (costs 2,500 Wood)
+      farm 34s: Wood 34s
+      clock: 13m 17s
+19. Trees level 4   (costs 4,800 Hay)
+      farm 1m 0s: Hay 1m 0s
+      clock: 14m 17s
+20. Carrots level 4   (costs 6,250 Wood)
+      farm 43s: Wood 43s
+      clock: 14m 59s
+21. Speed level 5   (costs 1,000 Carrot)
+      farm 1m 14s: Carrot 1m 14s
+      clock: 16m 13s
+22. Grass level 5   (costs 12,500 Wood)
+      farm 1m 16s: Wood 1m 16s
+      clock: 17m 30s
+23. Trees level 5   (costs 19,200 Hay)
+      farm 1m 20s: Hay 1m 20s
+      clock: 18m 50s
+24. Carrots level 5   (costs 31,200 Wood)
+      farm 1m 35s: Wood 1m 35s
+      clock: 20m 25s
+25. Carrots level 6   (costs 156,000 Wood)
+      farm 7m 57s: Wood 7m 57s
+      clock: 28m 22s
+26. Pumpkins level 1   (costs 500 Wood, 200 Carrot)
+      farm 4s: Wood 2s, Carrot 3s
+      clock: 28m 26s
+27. Pumpkins level 2   (costs 1,000 Carrot)
+      farm 13s: Carrot 13s
+      clock: 28m 39s
+28. Pumpkins level 3   (costs 4,000 Carrot)
+      farm 51s: Carrot 51s
+      clock: 29m 30s
+29. Pumpkins level 4   (costs 16,000 Carrot)
+      farm 3m 23s: Carrot 3m 23s
+      clock: 32m 52s
+30. Pumpkins level 5   (costs 64,000 Carrot)
+      farm 13m 31s: Carrot 13m 31s
+      clock: 46m 23s
+31. Expand level 5   (costs 1,000 Pumpkin)
+      farm 38s: Pumpkin 38s
+      clock: 47m 1s
+32. Pumpkins level 6   (costs 256,000 Carrot)
+      farm 52m 56s: Carrot 52m 56s
+      clock: 1h 39m 58s
+33. Cactus level 1   (costs 5,000 Pumpkin)
+      farm 1m 26s: Pumpkin 1m 26s
+      clock: 1h 41m 24s
+34. Cactus level 2   (costs 20,000 Pumpkin)
+      farm 5m 44s: Pumpkin 5m 44s
+      clock: 1h 47m 8s
+35. Expand level 6   (costs 8,000 Pumpkin)
+      farm 2m 18s: Pumpkin 2m 18s
+      clock: 1h 49m 26s
+36. Expand level 7   (costs 64,000 Pumpkin)
+      farm 18m 22s: Pumpkin 18m 22s
+      clock: 2h 7m 48s
+37. Cactus level 3   (costs 120,000 Pumpkin)
+      farm 34m 27s: Pumpkin 34m 27s
+      clock: 2h 42m 15s
+38. Dinosaurs level 1   (costs 2,000 Cactus)
+      farm 8s: Cactus 8s
+      clock: 2h 42m 23s
+39. Dinosaurs level 2   (costs 12,000 Cactus)
+      farm 49s: Cactus 49s
+      clock: 2h 43m 13s
+40. Dinosaurs level 3   (costs 72,000 Cactus)
+      farm 4m 56s: Cactus 4m 56s
+      clock: 2h 48m 9s
+41. Dinosaurs level 4   (costs 432,000 Cactus)
+      farm 29m 37s: Cactus 29m 37s
+      clock: 3h 17m 45s
+42. Mazes level 1   (costs 1,000 Weird_Substance)
+      farm 5s: Weird_Substance 5s
+      clock: 3h 17m 50s
+43. Mazes level 2   (costs 12,000 Cactus)
+      farm 49s: Cactus 49s
+      clock: 3h 18m 39s
+44. Mazes level 3   (costs 72,000 Cactus)
+      farm 4m 56s: Cactus 4m 56s
+      clock: 3h 23m 35s
+45. Mazes level 4   (costs 432,000 Cactus)
+      farm 29m 37s: Cactus 29m 37s
+      clock: 3h 53m 12s
+46. Leaderboard level 1   (costs 2,000,000 Bone, 1,000,000 Gold)
+      farm 5h 26m 30s: Bone 1h 38m 8s, Gold 3h 48m 22s
+      clock: 9h 19m 42s
+
+TIME SPENT FARMING EACH ITEM
+  Gold                 3h 48m 22s   (40.8%)
+  Bone                  1h 38m 8s   (17.5%)
+  Carrot                1h 18m 1s   (13.9%)
+  Cactus               1h 10m 52s   (12.7%)
+  Pumpkin               1h 2m 55s   (11.2%)
+  Wood                    15m 55s   ( 2.8%)
+  Hay                      5m 23s   ( 1.0%)
+  Weird_Substance              5s   ( 0.0%)
+
+UNLOCK ORDER FOR GAME CODE:
+Unlocks.Speed,
+Unlocks.Expand,
+Unlocks.Expand,
+Unlocks.Speed,
+Unlocks.Carrots,
+Unlocks.Trees,
+Unlocks.Expand,
+Unlocks.Carrots,
+Unlocks.Speed,
+Unlocks.Grass,
+Unlocks.Grass,
+Unlocks.Trees,
+Unlocks.Expand,
+Unlocks.Grass,
+Unlocks.Trees,
+Unlocks.Carrots,
+Unlocks.Speed,
+Unlocks.Grass,
+Unlocks.Trees,
+Unlocks.Carrots,
+Unlocks.Speed,
+Unlocks.Grass,
+Unlocks.Trees,
+Unlocks.Carrots,
+Unlocks.Carrots,
+Unlocks.Pumpkins,
+Unlocks.Pumpkins,
+Unlocks.Pumpkins,
+Unlocks.Pumpkins,
+Unlocks.Pumpkins,
+Unlocks.Expand,
+Unlocks.Pumpkins,
+Unlocks.Cactus,
+Unlocks.Cactus,
+Unlocks.Expand,
+Unlocks.Expand,
+Unlocks.Cactus,
+Unlocks.Dinosaurs,
+Unlocks.Dinosaurs,
+Unlocks.Dinosaurs,
+Unlocks.Dinosaurs,
+Unlocks.Mazes,
+Unlocks.Mazes,
+Unlocks.Mazes,
+Unlocks.Mazes,
+Unlocks.Leaderboard,

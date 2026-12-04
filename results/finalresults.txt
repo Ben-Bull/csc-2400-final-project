@@ -1,0 +1,7 @@
+Final results in the game (in hh:mm:ss)
+
+Brute Force: inconclusive (approx 24832 hours)
+
+Genetic: 11:50:18
+
+A*: 7:19:59

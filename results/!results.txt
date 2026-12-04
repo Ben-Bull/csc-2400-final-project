@@ -1,5 +1,0 @@
-Time of best brute force algorithm:
-
-Time of best genetic algorithm: 
-
-Time of best A* algorithm: 
